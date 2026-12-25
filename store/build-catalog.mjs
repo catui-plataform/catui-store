@@ -5,11 +5,14 @@ import { fileURLToPath } from 'node:url';
 import { inflateRawSync } from 'node:zlib';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const destination = join(root, 'store', 'catalog.json');
+// The same catalog in two places, each with its own addresses. The one of the root is read by CATui from 1.0.0 on. The one of store/ is read by
+// the build-zero releases, which take a package only from the name this repository had: GitHub sends that name here.
+const destinations = [['catui-store', join(root, 'catalog.json')], ['CATui', join(root, 'store', 'catalog.json')]];
 const refIndex = process.argv.indexOf('--ref');
 const contentRef = refIndex >= 0 ? process.argv[refIndex + 1] : 'main';
 if (!contentRef || !/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(contentRef)) throw new Error('Invalid content ref.');
-const raw = `https://raw.githubusercontent.com/catui-plataform/CATui/${contentRef}/store`;
+const address = repository => `https://raw.githubusercontent.com/catui-plataform/${repository}/${contentRef}/store`;
+const raw = address(destinations[0][0]);
 const coreOrder = ['cemu', 'citra', 'dolphin', 'eden', 'eglantine', 'lichii', 'flycast', 'genesis_plus_gx', 'melonds',
   'mesen', 'mgba', 'mupen64plus_next', 'pcsx2', 'ppsspp', 'rpcs3', 'snes9x', 'swanstation', 'shadps4'];
 const raConsoles = { genesis_plus_gx: [1, 11, 15], melonds: [18], mesen: [7], mgba: [4, 5, 6],
@@ -135,10 +138,13 @@ for (const platform of platforms) {
   }
 }
 const output = JSON.stringify({ ok: true, schemaVersion: 2, contentRef, items }, null, 2) + '\n';
+const catalogs = destinations.map(([repository, path]) => [path, output.replaceAll(`${raw}/`, `${address(repository)}/`)]);
 if (process.argv.includes('--check')) {
-  if (readFileSync(destination, 'utf8') !== output) throw new Error('Catalog is stale. Run node store/build-catalog.mjs.');
+  for (const [path, text] of catalogs) {
+    if (readFileSync(path, 'utf8') !== text) throw new Error(`${path} is stale. Run node store/build-catalog.mjs.`);
+  }
   console.log(`Verified ${items.length} packages, targets, hashes and download URLs.`);
 } else {
-  writeFileSync(destination, output);
-  console.log(`Built catalog for ${items.length} packages at ${contentRef}.`);
+  for (const [path, text] of catalogs) writeFileSync(path, text);
+  console.log(`Built catalogs for ${items.length} packages at ${contentRef}.`);
 }

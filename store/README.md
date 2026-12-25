@@ -6,6 +6,9 @@ Current targets: `windows/x86_64` and `linux/x86_64`. Categories are `cores` (Li
 the native CATui uses for the GIFs and videos of the media of the home; the Godot CATui ignores this category). Future targets can use `android`,
 `macos`, and architectures `x86_64`, `x86_32`, `arm64`, `arm32`.
 
+The catalog is written twice, with the same packages: `catalog.json` at the root, read by CATui from 1.0.0 on, and `store/catalog.json`,
+read by the build-zero releases, which only accept addresses with the old name of this repository (`CATui`).
+
 `catalog.json` schema 2 declares each package's target, runtime, version, SHA-256,
 exact entry point, icon, extensions, upstream repository and RetroAchievements capability.
 CATui filters targets before showing or installing a package. Seamless also requires
@@ -16,7 +19,7 @@ To update a package:
 1. Replace its binary/archive and update `<platform>/<architecture>/<category>/<id>/manifest.json`.
 2. Run `node store/build-catalog.mjs`.
 3. Run `node store/build-catalog.mjs --check`.
-4. Publish all changed files and the generated catalog together.
+4. Publish all changed files and both generated catalogs together.
 
 The initial Linux x86_64 test batch contains Citra, mGBA, Snes9x, Mesen and
 Genesis Plus GX, matching their Windows package IDs and metadata. Linux cores
