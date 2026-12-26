@@ -14,9 +14,11 @@ if (!contentRef || !/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(contentRef)) throw new E
 const address = repository => `https://raw.githubusercontent.com/catui-plataform/${repository}/${contentRef}/store`;
 const raw = address(destinations[0][0]);
 const coreOrder = ['cemu', 'citra', 'dolphin', 'eden', 'eglantine', 'lichii', 'flycast', 'genesis_plus_gx', 'melonds',
-  'mesen', 'mgba', 'mupen64plus_next', 'pcsx2', 'ppsspp', 'rpcs3', 'snes9x', 'swanstation', 'shadps4'];
+  'mesen', 'mgba', 'mupen64plus_next', 'pcsx2', 'ppsspp', 'rpcs3', 'snes9x', 'swanstation', 'shadps4',
+  'snes9x2010', 'gpsp', 'fceumm', 'picodrive'];
 const raConsoles = { genesis_plus_gx: [1, 11, 15], melonds: [18], mesen: [7], mgba: [4, 5, 6],
-  mupen64plus_next: [2], pcsx2: [21], ppsspp: [41], flycast: [40], snes9x: [3], swanstation: [12] };
+  mupen64plus_next: [2], pcsx2: [21], ppsspp: [41], flycast: [40], snes9x: [3], swanstation: [12],
+  snes9x2010: [3], gpsp: [5], fceumm: [7], picodrive: [1] };
 const directories = path => readdirSync(path, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name);
 const relativeFile = name => typeof name === 'string' && name.length > 0 && !name.includes('\\') &&
   !name.includes(':') && !name.startsWith('/') && name.split('/').every(p => p && p !== '.' && p !== '..');
@@ -92,11 +94,11 @@ for (const platform of platforms) {
         if (packageType === 'so') {
           const machines = { x86_64: 62, x86_32: 3, arm64: 183, arm32: 40 };
           const elfClass = ['x86_64', 'arm64'].includes(architecture) ? 2 : 1;
-          if (platform !== 'linux' || !filename.endsWith('.so') || entry !== filename ||
+          if (!['linux', 'android'].includes(platform) || !filename.endsWith('.so') || entry !== filename ||
               bytes.length < 64 || bytes.subarray(0, 4).toString('hex') !== '7f454c46' ||
               bytes[4] !== elfClass || bytes[5] !== 1 || bytes.readUInt16LE(16) !== 3 ||
               bytes.readUInt16LE(18) !== machines[architecture]) {
-            throw new Error(`Invalid Linux shared library or architecture: ${key}`);
+            throw new Error(`Invalid shared library or architecture: ${key}`);
           }
         } else {
           const magic = packageType === 'archive' ? '504b0304' : '4d5a';

@@ -1,0 +1,18 @@
+{
+  "id": "snes9x2010",
+  "title": "Snes9x 2010",
+  "author": "Snes9x",
+  "system": "SNES",
+  "description": "Lighter Super Nintendo emulator, for games that are slow on Snes9x.",
+  "extensions": [
+    "smc",
+    "sfc",
+    "swc",
+    "fig"
+  ],
+  "repository": "https://github.com/libretro/snes9x2010",
+  "icon": "icon.png",
+  "filename": "snes9x2010_libretro.so",
+  "entryFilename": "snes9x2010_libretro.so",
+  "packageType": "so"
+}

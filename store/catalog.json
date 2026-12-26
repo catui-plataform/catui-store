@@ -4,6 +4,330 @@
   "contentRef": "main",
   "items": [
     {
+      "id": "genesis_plus_gx",
+      "title": "Genesis Plus GX",
+      "author": "Genesis Plus GX",
+      "system": "Mega Drive",
+      "description": "Mega Drive emulator.",
+      "extensions": [
+        "md",
+        "gen",
+        "smd",
+        "bin"
+      ],
+      "repository": "https://github.com/ekeeke/Genesis-Plus-GX",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "genesis_plus_gx_libretro.so",
+      "entryFilename": "genesis_plus_gx_libretro.so",
+      "packageType": "so",
+      "coreId": "genesis_plus_gx",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "3c8b329789b2",
+      "packageVersion": "",
+      "buildVersion": "3c8b329789b2",
+      "size": "5.8 MB",
+      "sizeBytes": 6099364,
+      "sha256": "3c8b329789b2fabafcfcb9538b0db05583a714e83be6872b6334dbb07cbcd810",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/genesis_plus_gx/genesis_plus_gx_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/genesis_plus_gx/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          1,
+          11,
+          15
+        ]
+      }
+    },
+    {
+      "id": "mgba",
+      "title": "mGBA",
+      "author": "mGBA",
+      "system": "GBA",
+      "description": "Game Boy Advance emulator.",
+      "extensions": [
+        "gba",
+        "gb",
+        "gbc"
+      ],
+      "repository": "https://github.com/mgba-emu/mgba",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "mgba_libretro.so",
+      "entryFilename": "mgba_libretro.so",
+      "packageType": "so",
+      "coreId": "mgba",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "8d82c88a50f8",
+      "packageVersion": "",
+      "buildVersion": "8d82c88a50f8",
+      "size": "1.5 MB",
+      "sizeBytes": 1585532,
+      "sha256": "8d82c88a50f8708dccb9e7e4c22884b9600b462bbd8251435118c2820f90e461",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/mgba/mgba_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/mgba/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "snes9x",
+      "title": "Snes9x",
+      "author": "Snes9x",
+      "system": "SNES",
+      "description": "Super Nintendo emulator.",
+      "extensions": [
+        "smc",
+        "sfc",
+        "swc",
+        "fig",
+        "bs"
+      ],
+      "repository": "https://github.com/snes9xgit/snes9x",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "snes9x_libretro.so",
+      "entryFilename": "snes9x_libretro.so",
+      "packageType": "so",
+      "coreId": "snes9x",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "77333437ecf6",
+      "packageVersion": "",
+      "buildVersion": "77333437ecf6",
+      "size": "3.1 MB",
+      "sizeBytes": 3246956,
+      "sha256": "77333437ecf6071bbe3f193873c4d53393805006802fc6bed2ca12de0a89423e",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/snes9x/snes9x_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/snes9x/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "snes9x2010",
+      "title": "Snes9x 2010",
+      "author": "Snes9x",
+      "system": "SNES",
+      "description": "Lighter Super Nintendo emulator, for games that are slow on Snes9x.",
+      "extensions": [
+        "smc",
+        "sfc",
+        "swc",
+        "fig"
+      ],
+      "repository": "https://github.com/libretro/snes9x2010",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "snes9x2010_libretro.so",
+      "entryFilename": "snes9x2010_libretro.so",
+      "packageType": "so",
+      "coreId": "snes9x2010",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "2a1ffeefe5f7",
+      "packageVersion": "",
+      "buildVersion": "2a1ffeefe5f7",
+      "size": "1.6 MB",
+      "sizeBytes": 1636060,
+      "sha256": "2a1ffeefe5f7f9b2baa65f4f1ecc37f850cbceed13ed14138b11b4c23ca6e11e",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/snes9x2010/snes9x2010_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/snes9x2010/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "gpsp",
+      "title": "gpSP",
+      "author": "Exophase, notaz",
+      "system": "GBA",
+      "description": "Lighter Game Boy Advance emulator, for slow devices.",
+      "extensions": [
+        "gba",
+        "bin"
+      ],
+      "repository": "https://github.com/libretro/gpsp",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "gpsp_libretro.so",
+      "entryFilename": "gpsp_libretro.so",
+      "packageType": "so",
+      "coreId": "gpsp",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "bf156e952961",
+      "packageVersion": "",
+      "buildVersion": "bf156e952961",
+      "size": "0.6 MB",
+      "sizeBytes": 600124,
+      "sha256": "bf156e952961100d4a6498367bf87bbc2230746e1a47d4337828e7f60ee11712",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/gpsp/gpsp_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/gpsp/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "fceumm",
+      "title": "FCEUmm",
+      "author": "CaH4e3, FCEU team",
+      "system": "NES",
+      "description": "Nintendo Entertainment System emulator.",
+      "extensions": [
+        "nes",
+        "fds",
+        "unf",
+        "unif"
+      ],
+      "repository": "https://github.com/libretro/libretro-fceumm",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "fceumm_libretro.so",
+      "entryFilename": "fceumm_libretro.so",
+      "packageType": "so",
+      "coreId": "fceumm",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "e47e026c9f2f",
+      "packageVersion": "",
+      "buildVersion": "e47e026c9f2f",
+      "size": "1.5 MB",
+      "sizeBytes": 1595112,
+      "sha256": "e47e026c9f2f65055d24155cfeefb87216ca6987efbb5f85eed2781c225190a6",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/fceumm/fceumm_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/fceumm/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          7
+        ]
+      }
+    },
+    {
+      "id": "picodrive",
+      "title": "PicoDrive",
+      "author": "notaz, fdave",
+      "system": "Mega Drive",
+      "description": "Lighter Mega Drive emulator, for slow devices.",
+      "extensions": [
+        "md",
+        "gen",
+        "smd",
+        "bin"
+      ],
+      "repository": "https://github.com/libretro/picodrive",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "picodrive_libretro.so",
+      "entryFilename": "picodrive_libretro.so",
+      "packageType": "so",
+      "coreId": "picodrive",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "f1b584a024d8",
+      "packageVersion": "",
+      "buildVersion": "f1b584a024d8",
+      "size": "1.6 MB",
+      "sizeBytes": 1628688,
+      "sha256": "f1b584a024d8b3bee7adfe588cddb48d0dbc3ec59730aaf0a4c5611b634d6a3d",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/picodrive/picodrive_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/cores/picodrive/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          1
+        ]
+      }
+    },
+    {
       "id": "citra",
       "title": "Citra",
       "author": "Citra",

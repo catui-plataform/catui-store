@@ -1,0 +1,18 @@
+{
+  "id": "picodrive",
+  "title": "PicoDrive",
+  "author": "notaz, fdave",
+  "system": "Mega Drive",
+  "description": "Lighter Mega Drive emulator, for slow devices.",
+  "extensions": [
+    "md",
+    "gen",
+    "smd",
+    "bin"
+  ],
+  "repository": "https://github.com/libretro/picodrive",
+  "icon": "icon.png",
+  "filename": "picodrive_libretro.so",
+  "entryFilename": "picodrive_libretro.so",
+  "packageType": "so"
+}

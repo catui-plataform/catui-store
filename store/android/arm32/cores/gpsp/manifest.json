@@ -1,0 +1,16 @@
+{
+  "id": "gpsp",
+  "title": "gpSP",
+  "author": "Exophase, notaz",
+  "system": "GBA",
+  "description": "Lighter Game Boy Advance emulator, for slow devices.",
+  "extensions": [
+    "gba",
+    "bin"
+  ],
+  "repository": "https://github.com/libretro/gpsp",
+  "icon": "icon.png",
+  "filename": "gpsp_libretro.so",
+  "entryFilename": "gpsp_libretro.so",
+  "packageType": "so"
+}

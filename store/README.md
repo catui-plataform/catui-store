@@ -1,9 +1,9 @@
 # Store
 
 CATui packages are organized as `<platform>/<architecture>/<category>/<emulator>/`.
-Current targets: `windows/x86_64` and `linux/x86_64`. Categories are `cores` (Libretro), `seamless`
+Current targets: `windows/x86_64`, `linux/x86_64` and `android/arm32`. Categories are `cores` (Libretro), `seamless`
 (complete native emulator distributions) and `tools` (programs CATui itself runs, `runtime: "tool"`: FFmpeg, which
-the native CATui uses for the GIFs and videos of the media of the home; the Godot CATui ignores this category). Future targets can use `android`,
+the native CATui uses for the GIFs and videos of the media of the home; the Godot CATui ignores this category). Future targets can use
 `macos`, and architectures `x86_64`, `x86_32`, `arm64`, `arm32`.
 
 The catalog is written twice, with the same packages: `catalog.json` at the root, read by CATui from 1.0.0 on, and `store/catalog.json`,
@@ -37,6 +37,10 @@ the updated Linux-aware CATui Store installer, and working AppImage/FUSE support
 The installer restores execute permissions after extraction. The generator
 checks the ZIP entry's ELF format and CPU architecture before publishing.
 Upstream downloads and checksums are recorded in each `SOURCE.md`.
+
+Android arm32 packages are Libretro cores for projectors, TV boxes and other 32-bit devices, run by CATui for Android.
+All were measured on a 1.3 GHz Cortex-A53, see each `SOURCE.md`. Mesen is not offered because it only reaches 34 fps
+there, so FCEUmm is the NES core. Snes9x is the same binary CATui includes. There is no Citra, which is only built for arm64.
 
 Core source archives and integration patches remain alongside their existing packages
 in `windows/x86_64/cores/<id>/source/`. Native distributions retain their complete
