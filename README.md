@@ -1,41 +1,16 @@
-<p align="center">
-  <img src=".github/assets/banner_f.png" alt="CATui" width="640" />
-</p>
+<div align="center">
 
-<h3 align="center">CATui</h3>
+<a href="https://github.com/catui-plataform/catui"><img src=".github/assets/logo.gif" alt="CATui" width="438"></a>
 
-<p align="center">
-  An emulation frontend for your game library.
-</p>
+**The content of the CATui Store: the cores, emulators and tools you install from inside the app.**
 
-<p align="center">
-  <a href="https://github.com/catui-plataform/CATui/releases/latest">
-    <img src="https://img.shields.io/github/v/release/catui-plataform/CATui?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Latest%20release&amp;color=7CB342" alt="Latest release" />
-  </a>
-</p>
+<a href="https://github.com/catui-plataform/catui"><img src="https://img.shields.io/badge/Go_to-CATui-7CB342?style=for-the-badge&logo=github&logoColor=white" alt="Go to CATui"></a>
 
-<p align="center">
-  <a href="https://github.com/catui-plataform/CATui/releases">Downloads</a> &middot;
-  <a href="https://catui.xyz/">Website</a> &middot;
-  <a href="https://discord.gg/BYtFQpzBgZ">Discord</a>
-</p>
+</div>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href=".github/assets/home.png"><img src=".github/assets/home.png" alt="CATui home with a custom Sonic layout" width="100%" /></a>
-      <sub>Home</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href=".github/assets/library.png"><img src=".github/assets/library.png" alt="CATui game library in bubble view" width="100%" /></a>
-      <sub>Library</sub>
-    </td>
-  </tr>
-</table>
+This repository only holds what the Store downloads. The app itself, its code and its releases are in [catui-plataform/catui](https://github.com/catui-plataform/catui).
 
-## Store
-
-Core downloads and the catalog are in [`store/`](store/).
+How the packages are organized and updated: [store/README.md](store/README.md).
 
 ## AI Usage
 
@@ -47,6 +22,6 @@ AI assisted tools may be used for development tasks such as research, debugging,
 
 ## Feedback
 
-Report bugs in Issues or join us on Discord.
+Report bugs in [Issues](https://github.com/catui-plataform/catui/issues) or join us on [Discord](https://discord.gg/BYtFQpzBgZ).
 
 <sub>CATui does not include games or BIOS files.</sub>
