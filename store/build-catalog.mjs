@@ -15,7 +15,7 @@ const address = repository => `https://raw.githubusercontent.com/catui-plataform
 const raw = address(destinations[0][0]);
 const coreOrder = ['cemu', 'citra', 'dolphin', 'eden', 'eglantine', 'lichii', 'flycast', 'genesis_plus_gx', 'melonds',
   'mesen', 'mgba', 'mupen64plus_next', 'pcsx2', 'ppsspp', 'rpcs3', 'snes9x', 'swanstation', 'shadps4',
-  'snes9x2010', 'gpsp', 'fceumm', 'picodrive'];
+  'snes9x2010', 'gpsp', 'fceumm', 'picodrive', 'suyu'];
 const raConsoles = { genesis_plus_gx: [1, 11, 15], melonds: [18], mesen: [7], mgba: [4, 5, 6],
   mupen64plus_next: [2], pcsx2: [21], ppsspp: [41], flycast: [40], snes9x: [3], swanstation: [12],
   snes9x2010: [3], gpsp: [5], fceumm: [7], picodrive: [1] };

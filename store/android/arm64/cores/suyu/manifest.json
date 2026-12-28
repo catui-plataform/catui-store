@@ -1,0 +1,16 @@
+{
+  "id": "suyu",
+  "title": "Suyu",
+  "author": "suyu",
+  "system": "SWITCH",
+  "description": "Nintendo Switch emulator. Needs your own keys and 8 GB of memory. It does not pause yet.",
+  "extensions": [
+    "nsp",
+    "xci"
+  ],
+  "repository": "https://github.com/suyu-emu/suyu-main",
+  "icon": "icon.png",
+  "filename": "suyu_libretro.so",
+  "entryFilename": "suyu_libretro.so",
+  "packageType": "so"
+}

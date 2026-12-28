@@ -42,6 +42,9 @@ Android arm32 packages are Libretro cores for projectors, TV boxes and other 32-
 All were measured on a 1.3 GHz Cortex-A53, see each `SOURCE.md`. Mesen is not offered because it only reaches 34 fps
 there, so FCEUmm is the NES core. Snes9x is the same binary CATui includes. There is no Citra, which is only built for arm64.
 
+Android arm64 has Suyu, the Nintendo Switch core, as released by its project. It needs the keys of the player's console and a CATui newer than 1.1.0:
+older versions list it, but don't use it.
+
 Core source archives and integration patches remain alongside their existing packages
 in `windows/x86_64/cores/<id>/source/`. Native distributions retain their complete
 runtime files in ZIP format; `entryFilename` is relative to the ZIP root and is never
