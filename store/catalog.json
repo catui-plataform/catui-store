@@ -328,6 +328,52 @@
       }
     },
     {
+      "id": "eden",
+      "title": "Eden",
+      "author": "Eden",
+      "system": "Switch",
+      "description": "Nintendo Switch emulator. Requires prod.keys and firmware.",
+      "extensions": [
+        "nsp",
+        "xci",
+        "nro",
+        "nca",
+        "nso"
+      ],
+      "repository": "https://git.eden-emu.dev/eden-emu/eden",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "upstreamCommit": "db6678994b3e10eba37c7d7b39601c7224f966c1",
+      "filename": "eden_libretro.so",
+      "entryFilename": "eden_libretro.so",
+      "packageType": "so",
+      "coreId": "eden",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "fcbce777152a",
+      "packageVersion": "",
+      "buildVersion": "fcbce777152a",
+      "size": "23.8 MB",
+      "sizeBytes": 24948408,
+      "sha256": "fcbce777152a43760e08221c2b2d6b63e04b635f1603818d0f84ca5bc4bfe410",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/eden/eden_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/eden/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
       "id": "suyu",
       "title": "Suyu",
       "author": "suyu",
@@ -362,6 +408,60 @@
       "architecture": "arm64",
       "iconFile": "icon.png",
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/suyu/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
+      "id": "armsx2",
+      "title": "ARMSX2",
+      "author": "ARMSX2",
+      "system": "PS2",
+      "description": "PlayStation 2 emulator. Requires BIOS.",
+      "extensions": [
+        "elf",
+        "iso",
+        "ciso",
+        "chd",
+        "cso",
+        "zso",
+        "bin",
+        "mdf",
+        "nrg",
+        "dump",
+        "gz",
+        "img",
+        "irx"
+      ],
+      "repository": "https://github.com/ARMSX2/ARMSX2",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "upstreamCommit": "a45b4e0895af5a2e4f6eb0a8973321683794ebaf",
+      "filename": "armsx2_libretro.so",
+      "entryFilename": "armsx2_libretro.so",
+      "packageType": "so",
+      "coreId": "armsx2",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "ba4a52911795",
+      "packageVersion": "",
+      "buildVersion": "ba4a52911795",
+      "size": "32.1 MB",
+      "sizeBytes": 33693288,
+      "sha256": "ba4a52911795bedf313d7eb6fae12c3e892c0300fa37edd30ecb38e225adc095",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/armsx2/armsx2_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/armsx2/icon.png",
       "verified": true,
       "retroachievements": {
         "supported": false,

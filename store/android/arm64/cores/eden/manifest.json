@@ -1,0 +1,20 @@
+{
+  "id": "eden",
+  "title": "Eden",
+  "author": "Eden",
+  "system": "Switch",
+  "description": "Nintendo Switch emulator. Requires prod.keys and firmware.",
+  "extensions": [
+    "nsp",
+    "xci",
+    "nro",
+    "nca",
+    "nso"
+  ],
+  "repository": "https://git.eden-emu.dev/eden-emu/eden",
+  "icon": "icon.png",
+  "upstreamCommit": "db6678994b3e10eba37c7d7b39601c7224f966c1",
+  "filename": "eden_libretro.so",
+  "entryFilename": "eden_libretro.so",
+  "packageType": "so"
+}
