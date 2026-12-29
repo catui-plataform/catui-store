@@ -1092,53 +1092,6 @@
       }
     },
     {
-      "id": "cemu",
-      "title": "Cemu",
-      "author": "Cemu",
-      "system": "Wii U",
-      "filename": "cemu_libretro.dll",
-      "description": "Wii U emulator.",
-      "extensions": [
-        "wud",
-        "wux",
-        "wua",
-        "iso",
-        "rpx",
-        "elf",
-        "tmd"
-      ],
-      "repository": "https://github.com/cemu-project/Cemu",
-      "icon": "res://assets/images/catui/catui_placeholder.png",
-      "coreId": "cemu",
-      "category": "cores",
-      "runtime": "libretro",
-      "version": "4c719266e121",
-      "packageVersion": "",
-      "buildVersion": "4c719266e121",
-      "size": "26.5 MB",
-      "sizeBytes": 27782393,
-      "sha256": "4c719266e121a951f32f481506cbce4f4fa4bca4b97b6a261d840387ad249644",
-      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/cemu/cemu_libretro.dll",
-      "packageType": "dll",
-      "entryFilename": "cemu_libretro.dll",
-      "platforms": [
-        "windows"
-      ],
-      "architectures": [
-        "x86_64"
-      ],
-      "platform": "windows",
-      "architecture": "x86_64",
-      "iconFile": "icon.png",
-      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/cemu/icon.png",
-      "verified": true,
-      "retroachievements": {
-        "supported": false,
-        "mode": "unavailable",
-        "consoleIds": []
-      }
-    },
-    {
       "id": "citra",
       "title": "Citra",
       "author": "Citra",
@@ -1229,52 +1182,6 @@
       "architecture": "x86_64",
       "iconFile": "icon.png",
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/dolphin/icon.png",
-      "verified": true,
-      "retroachievements": {
-        "supported": false,
-        "mode": "unavailable",
-        "consoleIds": []
-      }
-    },
-    {
-      "id": "eden",
-      "title": "Eden",
-      "author": "Eden",
-      "system": "Switch",
-      "description": "Nintendo Switch emulator. Requires prod.keys and firmware.",
-      "extensions": [
-        "nsp",
-        "xci",
-        "nro",
-        "nca",
-        "nso"
-      ],
-      "repository": "https://git.eden-emu.dev/eden-emu/eden",
-      "icon": "res://assets/images/catui/catui_placeholder.png",
-      "version": "e0d47f2790e3",
-      "upstreamCommit": "e0d47f2790e3f758fa2188926a0bb2f56af6b310",
-      "coreId": "eden",
-      "filename": "eden_libretro.dll",
-      "category": "cores",
-      "runtime": "libretro",
-      "packageVersion": "e0d47f2790e3",
-      "buildVersion": "5887c143b6a3",
-      "size": "29.9 MB",
-      "sizeBytes": 31309824,
-      "sha256": "5887c143b6a32dce963269b24b377470b9b7a38f3fbacf6a3409411af4f21cb0",
-      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/eden/eden_libretro.dll",
-      "packageType": "dll",
-      "entryFilename": "eden_libretro.dll",
-      "platforms": [
-        "windows"
-      ],
-      "architectures": [
-        "x86_64"
-      ],
-      "platform": "windows",
-      "architecture": "x86_64",
-      "iconFile": "icon.png",
-      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/eden/icon.png",
       "verified": true,
       "retroachievements": {
         "supported": false,
@@ -1573,61 +1480,6 @@
       }
     },
     {
-      "id": "pcsx2",
-      "title": "PCSX2",
-      "author": "PCSX2",
-      "system": "PS2",
-      "description": "PlayStation 2 emulator. Requires BIOS.",
-      "extensions": [
-        "elf",
-        "iso",
-        "ciso",
-        "cue",
-        "bin",
-        "gz",
-        "chd",
-        "cso",
-        "zso",
-        "mdf",
-        "nrg",
-        "dump"
-      ],
-      "repository": "https://github.com/PCSX2/pcsx2",
-      "icon": "res://assets/images/catui/catui_placeholder.png",
-      "version": "685637d30b5e",
-      "upstreamCommit": "685637d30b5eaa8e5d7a587673a17577a92dcb88",
-      "coreId": "pcsx2",
-      "filename": "pcsx2_libretro.dll",
-      "category": "cores",
-      "runtime": "libretro",
-      "packageVersion": "685637d30b5e",
-      "buildVersion": "aedb1657ac37",
-      "size": "21.6 MB",
-      "sizeBytes": 22630400,
-      "sha256": "aedb1657ac372ccdfd0aea14463f3834bc4b96ce34b50f404c163a3f764653cf",
-      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/pcsx2/pcsx2_libretro.dll",
-      "packageType": "dll",
-      "entryFilename": "pcsx2_libretro.dll",
-      "platforms": [
-        "windows"
-      ],
-      "architectures": [
-        "x86_64"
-      ],
-      "platform": "windows",
-      "architecture": "x86_64",
-      "iconFile": "icon.png",
-      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/pcsx2/icon.png",
-      "verified": true,
-      "retroachievements": {
-        "supported": true,
-        "mode": "frontend",
-        "consoleIds": [
-          21
-        ]
-      }
-    },
-    {
       "id": "ppsspp",
       "title": "PPSSPP",
       "author": "PPSSPP",
@@ -1682,50 +1534,6 @@
       "iconFile": "icon.png",
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/ppsspp/icon.png",
       "verified": true
-    },
-    {
-      "id": "rpcs3",
-      "title": "RPCS3",
-      "author": "RPCS3",
-      "system": "PS3",
-      "filename": "rpcs3_catui.zip",
-      "description": "PlayStation 3 emulator. Requires firmware.",
-      "extensions": [
-        "elf",
-        "self",
-        "bin",
-        "iso"
-      ],
-      "packageType": "archive",
-      "entryFilename": "rpcs3/rpcs3_libretro.dll",
-      "repository": "https://github.com/RPCS3/rpcs3",
-      "icon": "res://assets/images/catui/catui_placeholder.png",
-      "coreId": "rpcs3",
-      "category": "cores",
-      "runtime": "libretro",
-      "version": "19394cd05ddb",
-      "packageVersion": "",
-      "buildVersion": "19394cd05ddb",
-      "size": "72.2 MB",
-      "sizeBytes": 75713095,
-      "sha256": "19394cd05ddb08afa4a8b699211d2bcad7cf869bda4c65dd18c30bf1cc3e8047",
-      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/rpcs3/rpcs3_catui.zip",
-      "platforms": [
-        "windows"
-      ],
-      "architectures": [
-        "x86_64"
-      ],
-      "platform": "windows",
-      "architecture": "x86_64",
-      "iconFile": "icon.svg",
-      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/rpcs3/icon.svg",
-      "verified": true,
-      "retroachievements": {
-        "supported": false,
-        "mode": "unavailable",
-        "consoleIds": []
-      }
     },
     {
       "id": "snes9x",
@@ -1830,52 +1638,6 @@
       "iconFile": "icon.png",
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/swanstation/icon.png",
       "verified": true
-    },
-    {
-      "title": "shadPS4",
-      "author": "shadPS4",
-      "version": "0.20.0",
-      "system": "ps4",
-      "filename": "shadps4_catui.zip",
-      "description": "PlayStation 4 emulator.",
-      "extensions": [
-        "pkg",
-        "fpkg",
-        "elf",
-        "self",
-        "iso",
-        "folder"
-      ],
-      "packageType": "archive",
-      "entryFilename": "shadps4_libretro.dll",
-      "repository": "https://github.com/shadps4-emu/shadPS4",
-      "icon": "res://assets/images/catui/catui_placeholder.png",
-      "id": "shadps4",
-      "coreId": "shadps4",
-      "category": "cores",
-      "runtime": "libretro",
-      "packageVersion": "0.20.0",
-      "buildVersion": "cf489c0889f9",
-      "size": "29.0 MB",
-      "sizeBytes": 30439733,
-      "sha256": "cf489c0889f9fc8c54440140d422e897e62ca92ed411a0cd011b2e6172ea8282",
-      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/shadps4/shadps4_catui.zip",
-      "platforms": [
-        "windows"
-      ],
-      "architectures": [
-        "x86_64"
-      ],
-      "platform": "windows",
-      "architecture": "x86_64",
-      "iconFile": "icon.png",
-      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/cores/shadps4/icon.png",
-      "verified": true,
-      "retroachievements": {
-        "supported": false,
-        "mode": "unavailable",
-        "consoleIds": []
-      }
     },
     {
       "id": "cemu_standalone",
