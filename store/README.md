@@ -45,8 +45,7 @@ there, so FCEUmm is the NES core. Snes9x is the same binary CATui includes. Ther
 Android arm64 has Suyu, the Nintendo Switch core, as released by its project. It needs the keys of the player's console and a CATui newer than 1.1.0:
 older versions list it, but don't use it.
 
-Eden (Nintendo Switch) and ARMSX2 (PlayStation 2) for Android arm64 are built from [catui-eden](https://github.com/catui-plataform/catui-eden)
-and [catui-armsx2](https://github.com/catui-plataform/catui-armsx2). They need a CATui newer than 1.1.0 too.
+Eden (Nintendo Switch) and ARMSX2 (PlayStation 2) for Android arm64 are modified builds made for CATui. They need a CATui newer than 1.1.0 too.
 
 Core source archives and integration patches remain alongside their existing packages
 in `windows/x86_64/cores/<id>/source/`. Native distributions retain their complete
