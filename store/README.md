@@ -47,6 +47,7 @@ older versions list it, but don't use it.
 
 Eden (Nintendo Switch) and ARMSX2 (PlayStation 2) for Android arm64 are modified builds made for CATui, with their code in `source.tar.gz`.
 They need a CATui newer than 1.1.0 too.
+mGBA (Game Boy Advance, Game Boy) for Android arm64 is the Libretro buildbot binary, like the arm32 one.
 
 Core source archives and integration patches remain alongside their existing packages
 in `windows/x86_64/cores/<id>/source/`. Native distributions retain their complete

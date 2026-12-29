@@ -374,6 +374,53 @@
       }
     },
     {
+      "id": "mgba",
+      "title": "mGBA",
+      "author": "mGBA",
+      "system": "GBA",
+      "description": "Game Boy Advance emulator.",
+      "extensions": [
+        "gba",
+        "gb",
+        "gbc"
+      ],
+      "repository": "https://github.com/mgba-emu/mgba",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "mgba_libretro.so",
+      "entryFilename": "mgba_libretro.so",
+      "packageType": "so",
+      "coreId": "mgba",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "a1ff030b2450",
+      "packageVersion": "",
+      "buildVersion": "a1ff030b2450",
+      "size": "2.4 MB",
+      "sizeBytes": 2472272,
+      "sha256": "a1ff030b245016dea59a8cb56d56d7810491af07bc11a1b20ac4dce2908194be",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/catui-store/main/store/android/arm64/cores/mgba/mgba_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/catui-store/main/store/android/arm64/cores/mgba/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
       "id": "suyu",
       "title": "Suyu",
       "author": "suyu",
