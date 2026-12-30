@@ -328,6 +328,46 @@
       }
     },
     {
+      "id": "ffmpeg",
+      "title": "FFmpeg",
+      "author": "FFmpeg",
+      "system": "",
+      "description": "Reads GIFs and videos of any format for the media of the home.",
+      "extensions": [],
+      "filename": "ffmpeg-android-arm32.zip",
+      "packageType": "archive",
+      "entryFilename": "ffmpeg",
+      "version": "9.1",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "repository": "https://ffmpeg.org",
+      "license": "GPL-3.0-or-later",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "coreId": "ffmpeg",
+      "category": "tools",
+      "runtime": "tool",
+      "packageVersion": "9.1",
+      "buildVersion": "29004cbab8db",
+      "size": "9.5 MB",
+      "sizeBytes": 10010440,
+      "sha256": "29004cbab8db73960b36d08dd17355268fdf70798aa4699d30493584dfb08043",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/tools/ffmpeg/ffmpeg-android-arm32.zip",
+      "platform": "android",
+      "architecture": "arm32",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm32/tools/ffmpeg/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
       "id": "eden",
       "title": "Eden",
       "author": "Eden",
@@ -509,6 +549,46 @@
       "architecture": "arm64",
       "iconFile": "icon.png",
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/armsx2/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
+      "id": "ffmpeg",
+      "title": "FFmpeg",
+      "author": "FFmpeg",
+      "system": "",
+      "description": "Reads GIFs and videos of any format for the media of the home.",
+      "extensions": [],
+      "filename": "ffmpeg-android-arm64.zip",
+      "packageType": "archive",
+      "entryFilename": "ffmpeg",
+      "version": "9.1",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "repository": "https://ffmpeg.org",
+      "license": "GPL-3.0-or-later",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "coreId": "ffmpeg",
+      "category": "tools",
+      "runtime": "tool",
+      "packageVersion": "9.1",
+      "buildVersion": "ac8e0f62add4",
+      "size": "10.0 MB",
+      "sizeBytes": 10536793,
+      "sha256": "ac8e0f62add43157e25ff6732a8d5be36bf4010e39c2ea16de07cc5bfc5b7583",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/tools/ffmpeg/ffmpeg-android-arm64.zip",
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/tools/ffmpeg/icon.png",
       "verified": true,
       "retroachievements": {
         "supported": false,

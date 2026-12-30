@@ -23,7 +23,7 @@ const directories = path => readdirSync(path, { withFileTypes: true }).filter(e 
 const relativeFile = name => typeof name === 'string' && name.length > 0 && !name.includes('\\') &&
   !name.includes(':') && !name.startsWith('/') && name.split('/').every(p => p && p !== '.' && p !== '..');
 const items = [];
-// ZIP central-directory lookup: validate the declared Linux entry without
+// ZIP central-directory lookup: validate the declared Linux or Android entry without
 // executing the upstream application or adding a package-manager dependency.
 function archivedEntry(bytes, entry) {
   let end = -1;
@@ -108,13 +108,13 @@ for (const platform of platforms) {
           if (packageType !== 'archive' || platform === 'windows' && !entry.toLowerCase().endsWith('.exe')) {
             throw new Error(`Seamless and tool packages must specify the exact archived executable: ${key}`);
           }
-          if (platform === 'linux') {
+          if (['linux', 'android'].includes(platform)) {
             const binary = archivedEntry(bytes, entry);
             const machines = { x86_64: 62, x86_32: 3, arm64: 183, arm32: 40 };
             if (binary.length < 64 || binary.subarray(0, 4).toString('hex') !== '7f454c46' ||
                 binary[4] !== (['x86_64', 'arm64'].includes(architecture) ? 2 : 1) || binary[5] !== 1 ||
                 ![2, 3].includes(binary.readUInt16LE(16)) || binary.readUInt16LE(18) !== machines[architecture]) {
-              throw new Error(`Invalid Linux executable or architecture: ${key}`);
+              throw new Error(`Invalid executable or architecture: ${key}`);
             }
           }
         }

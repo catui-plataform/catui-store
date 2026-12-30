@@ -1,0 +1,21 @@
+{
+  "id": "ffmpeg",
+  "title": "FFmpeg",
+  "author": "FFmpeg",
+  "system": "",
+  "description": "Reads GIFs and videos of any format for the media of the home.",
+  "extensions": [],
+  "filename": "ffmpeg-android-arm32.zip",
+  "packageType": "archive",
+  "entryFilename": "ffmpeg",
+  "version": "9.1",
+  "platforms": [
+    "android"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "repository": "https://ffmpeg.org",
+  "license": "GPL-3.0-or-later",
+  "icon": "icon.png"
+}
