@@ -42,9 +42,6 @@ Android arm32 packages are Libretro cores for projectors, TV boxes and other 32-
 All were measured on a 1.3 GHz Cortex-A53, see each `SOURCE.md`. Mesen is not offered because it only reaches 34 fps
 there, so FCEUmm is the NES core. Snes9x is the same binary CATui includes. There is no Citra, which is only built for arm64.
 
-Android arm64 has Suyu, the Nintendo Switch core, as released by its project. It needs the keys of the player's console and a CATui newer than 1.1.0:
-older versions list it, but don't use it.
-
 Eden (Nintendo Switch) and ARMSX2 (PlayStation 2) for Android arm64 are modified builds made for CATui, with their code in `source.tar.gz`.
 They need a CATui newer than 1.1.0 too.
 mGBA (Game Boy Advance, Game Boy) for Android arm64 is the Libretro buildbot binary, like the arm32 one.
