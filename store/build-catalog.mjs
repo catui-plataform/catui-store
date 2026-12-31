@@ -15,10 +15,11 @@ const address = repository => `https://raw.githubusercontent.com/catui-plataform
 const raw = address(destinations[0][0]);
 const coreOrder = ['cemu', 'citra', 'dolphin', 'eden', 'eglantine', 'lichii', 'flycast', 'genesis_plus_gx', 'melonds',
   'mesen', 'mgba', 'mupen64plus_next', 'pcsx2', 'ppsspp', 'rpcs3', 'snes9x', 'swanstation', 'shadps4',
-  'snes9x2010', 'gpsp', 'fceumm', 'picodrive', 'armsx2'];
+  'snes9x2010', 'gpsp', 'fceumm', 'picodrive', 'pcsx_rearmed', 'mupen64plus_next_gles3', 'armsx2'];
 const raConsoles = { genesis_plus_gx: [1, 11, 15], melonds: [18], mesen: [7], mgba: [4, 5, 6],
   mupen64plus_next: [2], pcsx2: [21], ppsspp: [41], flycast: [40], snes9x: [3], swanstation: [12],
-  snes9x2010: [3], gpsp: [5], fceumm: [7], picodrive: [1] };
+  snes9x2010: [3], gpsp: [5], fceumm: [7], picodrive: [1], pcsx_rearmed: [12],
+  mupen64plus_next_gles3: [2] };
 const directories = path => readdirSync(path, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name);
 const relativeFile = name => typeof name === 'string' && name.length > 0 && !name.includes('\\') &&
   !name.includes(':') && !name.startsWith('/') && name.split('/').every(p => p && p !== '.' && p !== '..');

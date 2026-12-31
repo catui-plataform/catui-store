@@ -1,0 +1,18 @@
+{
+  "id": "fceumm",
+  "title": "FCEUmm",
+  "author": "CaH4e3, FCEU team",
+  "system": "NES",
+  "description": "Nintendo Entertainment System emulator.",
+  "extensions": [
+    "nes",
+    "fds",
+    "unf",
+    "unif"
+  ],
+  "repository": "https://github.com/libretro/libretro-fceumm",
+  "icon": "icon.png",
+  "filename": "fceumm_libretro.so",
+  "entryFilename": "fceumm_libretro.so",
+  "packageType": "so"
+}

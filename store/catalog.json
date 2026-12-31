@@ -368,6 +368,51 @@
       }
     },
     {
+      "id": "citra",
+      "title": "Citra",
+      "author": "Citra",
+      "system": "3DS",
+      "description": "Nintendo 3DS emulator.",
+      "extensions": [
+        "3ds",
+        "3dsx",
+        "cci",
+        "cxi",
+        "cia"
+      ],
+      "repository": "https://github.com/citra-emu/citra",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "citra_libretro.so",
+      "entryFilename": "citra_libretro.so",
+      "packageType": "so",
+      "coreId": "citra",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "dc01423f3b93",
+      "packageVersion": "",
+      "buildVersion": "dc01423f3b93",
+      "size": "30.0 MB",
+      "sizeBytes": 31502656,
+      "sha256": "dc01423f3b9354a26459bf377815ea2fea83daac67b730c0fdfdb8a0d264e2b5",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/citra/citra_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/citra/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
       "id": "eden",
       "title": "Eden",
       "author": "Eden",
@@ -411,6 +456,54 @@
         "supported": false,
         "mode": "unavailable",
         "consoleIds": []
+      }
+    },
+    {
+      "id": "genesis_plus_gx",
+      "title": "Genesis Plus GX",
+      "author": "Genesis Plus GX",
+      "system": "Mega Drive",
+      "description": "Mega Drive emulator.",
+      "extensions": [
+        "md",
+        "gen",
+        "smd",
+        "bin"
+      ],
+      "repository": "https://github.com/ekeeke/Genesis-Plus-GX",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "genesis_plus_gx_libretro.so",
+      "entryFilename": "genesis_plus_gx_libretro.so",
+      "packageType": "so",
+      "coreId": "genesis_plus_gx",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "50eceafe6e8d",
+      "packageVersion": "",
+      "buildVersion": "50eceafe6e8d",
+      "size": "10.6 MB",
+      "sizeBytes": 11071544,
+      "sha256": "50eceafe6e8dbaac5f1d94110793173639ca31499e49062e3babf95ae92d858c",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/genesis_plus_gx/genesis_plus_gx_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/genesis_plus_gx/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          1,
+          11,
+          15
+        ]
       }
     },
     {
@@ -504,6 +597,146 @@
         "mode": "frontend",
         "consoleIds": [
           3
+        ]
+      }
+    },
+    {
+      "id": "fceumm",
+      "title": "FCEUmm",
+      "author": "CaH4e3, FCEU team",
+      "system": "NES",
+      "description": "Nintendo Entertainment System emulator.",
+      "extensions": [
+        "nes",
+        "fds",
+        "unf",
+        "unif"
+      ],
+      "repository": "https://github.com/libretro/libretro-fceumm",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "fceumm_libretro.so",
+      "entryFilename": "fceumm_libretro.so",
+      "packageType": "so",
+      "coreId": "fceumm",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "5818bb3d96e4",
+      "packageVersion": "",
+      "buildVersion": "5818bb3d96e4",
+      "size": "2.9 MB",
+      "sizeBytes": 3004680,
+      "sha256": "5818bb3d96e4486bcb2df849bbe41c48e111f9406765f42eabede991fcc59a72",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/fceumm/fceumm_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/fceumm/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          7
+        ]
+      }
+    },
+    {
+      "id": "pcsx_rearmed",
+      "title": "PCSX-ReARMed",
+      "author": "PCSX Team, notaz, Exophase",
+      "system": "PS1",
+      "description": "PlayStation emulator. Needs no BIOS.",
+      "extensions": [
+        "cue",
+        "bin",
+        "iso",
+        "img",
+        "chd",
+        "pbp",
+        "m3u"
+      ],
+      "repository": "https://github.com/libretro/pcsx_rearmed",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "pcsx_rearmed_libretro.so",
+      "entryFilename": "pcsx_rearmed_libretro.so",
+      "packageType": "so",
+      "coreId": "pcsx_rearmed",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "4100f4754a48",
+      "packageVersion": "",
+      "buildVersion": "4100f4754a48",
+      "size": "1.5 MB",
+      "sizeBytes": 1578408,
+      "sha256": "4100f4754a48bc4c23a3263df8f56bdd9ed0b655f691408de52803757b906509",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/pcsx_rearmed/pcsx_rearmed_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/pcsx_rearmed/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          12
+        ]
+      }
+    },
+    {
+      "id": "mupen64plus_next_gles3",
+      "title": "Mupen64Plus-Next",
+      "author": "Mupen64Plus-Next",
+      "system": "N64",
+      "description": "Nintendo 64 emulator.",
+      "extensions": [
+        "n64",
+        "z64",
+        "v64"
+      ],
+      "repository": "https://github.com/libretro/mupen64plus-libretro-nx",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "mupen64plus_next_gles3_libretro.so",
+      "entryFilename": "mupen64plus_next_gles3_libretro.so",
+      "packageType": "so",
+      "coreId": "mupen64plus_next_gles3",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "41e3733bab6c",
+      "packageVersion": "",
+      "buildVersion": "41e3733bab6c",
+      "size": "5.9 MB",
+      "sizeBytes": 6203512,
+      "sha256": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/mupen64plus_next_gles3/mupen64plus_next_gles3_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/mupen64plus_next_gles3/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          2
         ]
       }
     },

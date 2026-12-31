@@ -1,0 +1,21 @@
+{
+  "id": "pcsx_rearmed",
+  "title": "PCSX-ReARMed",
+  "author": "PCSX Team, notaz, Exophase",
+  "system": "PS1",
+  "description": "PlayStation emulator. Needs no BIOS.",
+  "extensions": [
+    "cue",
+    "bin",
+    "iso",
+    "img",
+    "chd",
+    "pbp",
+    "m3u"
+  ],
+  "repository": "https://github.com/libretro/pcsx_rearmed",
+  "icon": "icon.png",
+  "filename": "pcsx_rearmed_libretro.so",
+  "entryFilename": "pcsx_rearmed_libretro.so",
+  "packageType": "so"
+}
