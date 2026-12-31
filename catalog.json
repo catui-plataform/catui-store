@@ -461,6 +461,53 @@
       }
     },
     {
+      "id": "snes9x",
+      "title": "Snes9x",
+      "author": "Snes9x",
+      "system": "SNES",
+      "description": "Super Nintendo emulator.",
+      "extensions": [
+        "smc",
+        "sfc",
+        "swc",
+        "fig",
+        "bs"
+      ],
+      "repository": "https://github.com/snes9xgit/snes9x",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "snes9x_libretro.so",
+      "entryFilename": "snes9x_libretro.so",
+      "packageType": "so",
+      "coreId": "snes9x",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "75665259fb5e",
+      "packageVersion": "",
+      "buildVersion": "75665259fb5e",
+      "size": "2.9 MB",
+      "sizeBytes": 3023344,
+      "sha256": "75665259fb5e8de7e494ef5baee98ea64907a39f3d78e51ababfa5696acc297f",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/catui-store/main/store/android/arm64/cores/snes9x/snes9x_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/catui-store/main/store/android/arm64/cores/snes9x/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          3
+        ]
+      }
+    },
+    {
       "id": "armsx2",
       "title": "ARMSX2",
       "author": "ARMSX2",

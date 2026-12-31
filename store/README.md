@@ -40,7 +40,7 @@ Upstream downloads and checksums are recorded in each `SOURCE.md`.
 
 Android arm32 packages are Libretro cores for projectors, TV boxes and other 32-bit devices, run by CATui for Android.
 All were measured on a 1.3 GHz Cortex-A53, see each `SOURCE.md`. Mesen is not offered because it only reaches 34 fps
-there, so FCEUmm is the NES core. Snes9x is the same binary CATui includes. There is no Citra, which is only built for arm64.
+there, so FCEUmm is the NES core. Snes9x is built from the same commit as the arm64 one. There is no Citra, which is only built for arm64.
 
 Eden (Nintendo Switch) and ARMSX2 (PlayStation 2) for Android arm64 are modified builds made for CATui, with their code in `source.tar.gz`.
 They need a CATui newer than 1.1.0 too.
