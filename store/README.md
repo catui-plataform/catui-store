@@ -44,8 +44,8 @@ there, so FCEUmm is the NES core. Snes9x is built from the same commit as the ar
 
 Eden (Nintendo Switch) and ARMSX2 (PlayStation 2) for Android arm64 are modified builds made for CATui, with their code in `source.tar.gz`.
 They need a CATui newer than 1.1.0 too.
-mGBA (Game Boy Advance, Game Boy), Genesis Plus GX (Mega Drive), PCSX-ReARMed (PlayStation), FCEUmm (NES), Mupen64Plus-Next (Nintendo 64)
-and Citra (Nintendo 3DS) for Android arm64 are Libretro buildbot binaries, like the arm32 ones.
+mGBA (Game Boy Advance, Game Boy), Genesis Plus GX (Mega Drive), PCSX-ReARMed (PlayStation), FCEUmm (NES), Mupen64Plus-Next (Nintendo 64),
+melonDS DS (Nintendo DS) and Citra (Nintendo 3DS) for Android arm64 are Libretro buildbot binaries, like the arm32 ones.
 
 Core source archives and integration patches remain alongside their existing packages
 in `windows/x86_64/cores/<id>/source/`. Native distributions retain their complete

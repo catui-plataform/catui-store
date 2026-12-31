@@ -1,0 +1,17 @@
+{
+  "id": "melondsds",
+  "title": "melonDS",
+  "author": "Jesse Talavera, melonDS Team",
+  "system": "NDS",
+  "description": "Nintendo DS emulator. Needs no BIOS.",
+  "extensions": [
+    "nds",
+    "ids",
+    "dsi"
+  ],
+  "repository": "https://github.com/JesseTG/melonds-ds",
+  "icon": "icon.png",
+  "filename": "melondsds_libretro.so",
+  "entryFilename": "melondsds_libretro.so",
+  "packageType": "so"
+}

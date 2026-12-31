@@ -13,7 +13,7 @@ const contentRef = refIndex >= 0 ? process.argv[refIndex + 1] : 'main';
 if (!contentRef || !/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(contentRef)) throw new Error('Invalid content ref.');
 const address = repository => `https://raw.githubusercontent.com/catui-plataform/${repository}/${contentRef}/store`;
 const raw = address(destinations[0][0]);
-const coreOrder = ['cemu', 'citra', 'dolphin', 'eden', 'eglantine', 'lichii', 'flycast', 'genesis_plus_gx', 'melonds',
+const coreOrder = ['cemu', 'citra', 'dolphin', 'eden', 'eglantine', 'lichii', 'flycast', 'genesis_plus_gx', 'melonds', 'melondsds',
   'mesen', 'mgba', 'mupen64plus_next', 'pcsx2', 'ppsspp', 'rpcs3', 'snes9x', 'swanstation', 'shadps4',
   'snes9x2010', 'gpsp', 'fceumm', 'picodrive', 'pcsx_rearmed', 'mupen64plus_next_gles3', 'armsx2'];
 const raConsoles = { genesis_plus_gx: [1, 11, 15], melonds: [18], mesen: [7], mgba: [4, 5, 6],

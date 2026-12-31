@@ -507,6 +507,49 @@
       }
     },
     {
+      "id": "melondsds",
+      "title": "melonDS",
+      "author": "Jesse Talavera, melonDS Team",
+      "system": "NDS",
+      "description": "Nintendo DS emulator. Needs no BIOS.",
+      "extensions": [
+        "nds",
+        "ids",
+        "dsi"
+      ],
+      "repository": "https://github.com/JesseTG/melonds-ds",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "filename": "melondsds_libretro.so",
+      "entryFilename": "melondsds_libretro.so",
+      "packageType": "so",
+      "coreId": "melondsds",
+      "category": "cores",
+      "runtime": "libretro",
+      "version": "9915df9386e7",
+      "packageVersion": "",
+      "buildVersion": "9915df9386e7",
+      "size": "5.8 MB",
+      "sizeBytes": 6098584,
+      "sha256": "9915df9386e7dec21ef1a9584e56d1fb1386ff60e5cc3b5ea411b5926a02d8a0",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/melondsds/melondsds_libretro.so",
+      "platforms": [
+        "android"
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "platform": "android",
+      "architecture": "arm64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/melondsds/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
       "id": "mgba",
       "title": "mGBA",
       "author": "mGBA",
