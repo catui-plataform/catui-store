@@ -813,12 +813,12 @@
       "coreId": "armsx2",
       "category": "cores",
       "runtime": "libretro",
-      "version": "edaa63e26eb6",
+      "version": "853e14c67fef",
       "packageVersion": "",
-      "buildVersion": "edaa63e26eb6",
+      "buildVersion": "853e14c67fef",
       "size": "32.1 MB",
-      "sizeBytes": 33693544,
-      "sha256": "edaa63e26eb674308cdba11652e85de0842c04202827349c26e0ab0e42806792",
+      "sizeBytes": 33693864,
+      "sha256": "853e14c67feff6d9d6c5f867493005eeef9a9a14406efc0077d87a124572aa63",
       "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/armsx2/armsx2_libretro.so",
       "platforms": [
         "android"
@@ -832,9 +832,11 @@
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/android/arm64/cores/armsx2/icon.png",
       "verified": true,
       "retroachievements": {
-        "supported": false,
-        "mode": "unavailable",
-        "consoleIds": []
+        "supported": true,
+        "mode": "frontend",
+        "consoleIds": [
+          21
+        ]
       }
     },
     {
